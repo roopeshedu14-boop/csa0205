@@ -1,0 +1,661 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (\050anonymous\051)
+/CreationDate (D\07220261228090809\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261228090809\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (\050anonymous\051)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 13 0 R 16 0 R 18 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 7221
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.65 w
+n 34.01575 31.1811 527.2441 779.5276 re S
+.4 w
+n 51.02362 45.35433 m 51.02362 796.5354 l S
+n 544.252 45.35433 m 544.252 796.5354 l S
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 62.3622 796.5354 Tm (TASK 2 - NUMERICAL ACCURACY) Tj T* ET
+BT 1 0 0 1 511.3614 45.35433 Tm (Page 1) Tj T* ET
+n 62.3622 790.8661 m 532.9134 790.8661 l S
+q
+1 0 0 1 68.3622 751.5276 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 18 Tf 22 TL 200.8532 0 Td (TASK 2) Tj T* -200.8532 0 Td ET
+Q
+Q
+q
+1 0 0 1 68.3622 701.5276 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F3 18 Tf 22 TL 39.09624 0 Td (SELECT TYPES AND PROTECT NUMERICAL) Tj T* 141.03 0 Td (ACCURACY) Tj T* -180.1262 0 Td ET
+Q
+Q
+q
+1 0 0 1 68.3622 681.5276 cm
+q
+BT 1 0 0 1 0 3 Tm 14 TL /F2 11 Tf 0 0 0 rg (Student Name: V P Pragadeesh  ) Tj (  |  ) Tj (  Register No: 1912250577) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 661.5276 cm
+q
+BT 1 0 0 1 0 3 Tm 14 TL /F2 11 Tf 0 0 0 rg (Maximum Marks: 10  ) Tj (  |  ) Tj (  Bloom\222s Level: K4 / K5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 638.5276 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 14 Tf 17 TL (1. Problem analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 590.5276 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F2 11 Tf 14 TL (The water board must accumulate thousands of bills without losing accuracy at the nearest paisa. The) Tj T* (program must also handle unsigned meter readings safely when a meter rolls over. This analysis selects) Tj T* (suitable C types and evaluates their limits and rounding behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 567.5276 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 14 Tf 17 TL (2. Type-selection data dictionary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 201.5276 cm
+q
+.960784 .960784 .960784 rg
+n 0 360 456.378 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 344 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Field) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 344 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (C type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 344 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Reason) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 323 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Connection ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 323 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (char[20]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 312 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Preserves leading zeros; limit to 19 characters plus) Tj T* (terminator.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 291 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Billing period) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 291 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (int year, month) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 291 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Validate month 1\22612 and a supported year range.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 270 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Connection type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 270 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (enum) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 270 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Domestic or commercial; validate input before use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 249 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Previous/current reading) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 249 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (uint32_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 238 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Store thousandths of m\263 \(ticks\), not fractional binary) Tj T* (values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 217 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Rollover status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 217 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (bool) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 217 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Verified flag; include stdbool.h.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 196 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Meter modulus) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 196 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (uint64_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 196 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Positive configured cycle in ticks; allows a 2^32 cycle.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Consumption) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (uint64_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Non-negative difference in ticks after validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Service fee / total) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (int64_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 143 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Store signed 64-bit paise; require non-negative) Tj T* (amounts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 122 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Unit rate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 122 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (int64_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 111 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Paise per m\263 if tariff has whole-paisa precision;) Tj T* (otherwise use finer scale.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Usage charge) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (int64_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 79 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Rounded paise; calculate with checked intermediate) Tj T* (arithmetic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Tariff bands / dates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (uint64_t limits; int dates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F2 9 Tf 11 TL (Versioned configuration; validate ordering and) Tj T* (effective period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Bill count / batch index) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (size_t) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Use for array sizes and iteration; check capacity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Itemised bill) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.0551 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (struct Bill) Tj T* ET
+Q
+Q
+q
+1 0 0 1 249.7795 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 9 Tf 11 TL (Contains ID, period, readings, charges and total.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.45 w
+n 0 360 m 456.378 360 l S
+n 0 0 m 456.378 0 l S
+n 0 0 m 0 360 l S
+n 456.378 0 m 456.378 360 l S
+n 0 339 m 456.378 339 l S
+n 0 307 m 456.378 307 l S
+n 0 286 m 456.378 286 l S
+n 0 265 m 456.378 265 l S
+n 0 233 m 456.378 233 l S
+n 0 212 m 456.378 212 l S
+n 0 191 m 456.378 191 l S
+n 0 170 m 456.378 170 l S
+n 0 138 m 456.378 138 l S
+n 0 106 m 456.378 106 l S
+n 0 74 m 456.378 74 l S
+n 0 42 m 456.378 42 l S
+n 0 21 m 456.378 21 l S
+n 119.0551 0 m 119.0551 360 l S
+n 243.7795 0 m 243.7795 360 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+136.0042 681.4406 71.252 12.4 re
+f*
+0 0 0 rg
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 136.8042 684.5606 Tm
+(Roopesh\056D) Tj
+T*
+ET
+1 1 1 rg
+n
+288.5192 681.4406 56.6 12.4 re
+f*
+0 0 0 rg
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 289.3192 684.5606 Tm
+(1911260284) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Symbol
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2140
+>>
+stream
+GatU4=]=?M&:WeDoHW$E68KNc[85^D6:*R:GcR"-X\c;[[^FKt*>%DckF9k-YlPq=;1Re*pXdGZIk=,:I[L*RVF9#D])9@"EE]H"#t*)!QJO:?%*,6CZ]$GDR*9_jZC&Hj`lR;F_1c:X]"W`H6`$UU1VBZpgWV@^j_tj@@G/N'.,E.Y^15f_V$&GZY7LoIT5X+oT'b#=3I(t*D`Ab&bd,M0LDpdhH>AYkq;U]=8)eVVT0E;IrpFBIF\>g-q<,Ajq=!4gi[ZV;Hm?UB$t>UViDF'5$.b:7k`'DSc87Z(@1'K_%A-d42lD3+FZ(B7\lW^Goi[Yke^UY]HAo]dXnVC=KkT\;\B<`NbFhX*.a'd[&h8NM/Lq16Lr)8+i^B(X+6,n(Tc?As'gF?Z0YP@@=:9]o,-DSHK32q8Xn!aZTAjZ]O$V1o`KN[kjNBT?1E"S\gHe_!'Yq#r1A+o4h-*i:jdCQ-*eQEYQAMDuo/Y&5l[b]&-5gnIs.dekr&B>i]!GO8UdZJ+RFOSDkLi9L$^nj1qCOkI8ZSuAO]&CfWa92c/CV,/Yl2>:%XLkEI,m0&G>-U%o^./'0uIdsRE-SmY[!5A3)_28p#_[CopIVDCO)8n,Fuc#YqJ5PO,gCiYVnJq6II0V6!39QR_t5Zl@;T+nFNrKjWe69"95sQOL!HZ_S])E!r`&oX1O/QS&Je<-KnhuLS2V]AR&=6/:`IRV8l^Jd5R[5%mO@uFr:5^%AGodQUigh$I<aG]?^bQi_ri6YeoB1b*(()"cl.k1I9L8(r:XZ4"g9pIE!s^8jjZhcp\+68!u+uO#NHcF)G,52_E(VL$RHa\M$4>J$Q(SOpB.&&%@IPG;gTSRPR7K/hdc(15o-GS1%_45;8+AZCWI_eEq`Wn#gSiZ=SWJ?"B=N]J78d=](?W`3g@$Zt"]4k-Tm0!R:?SoG=@(,Wb']9Fu%Y_W2cIk_mDc<4Y:FD\%$gAGI]fNe)YjA7i?clhD^ck"F'N_!flMmbLC[hj,n([6G\3^DaLr=)Ha;5G'f'qfY&-QGRU:G:RDbXPeVf<\PFmOE.*2N.r(cG-lkKY[Z>H'o_u(n=8<d-\coe)U2d=cO2q*a.T'fm$W^d4S.8B5hY$Zp\+X`)EG,6dqT$L,t`MQ6cgii&1OIp"rV:K,f32s:1AtK1dc].J",^_r3J.L&`GFi<q3aM6&<rOC6GHgZiRpI8h0B]Y2`$OfkNFLZ1BhPeDTWb"tIWESQ>5aP!QSqJFqie&r`=>g7TsrijGN6Njo(CTchT!d#P+TMS-#@C'm5oeQnPs.3-N#6h*S-rX?2KL>k$WFdf!dbtt$E-r<kGE?u(*P@%m';^U+I`i^03ct.$(pa65B'J$WJcD=65a$kT7Un(`4<F-0ET;e*-G&Jf7,=gR93eCluCLVW9%%9+dM$@W$pD'O+qUXSt;Tl>Cp-[GO(6i$<MmDnF=4<6s=^LQI+@-R\^Ab4V+Oi$5TreWb7`X4>OQ0nN83%pj2`;pc'p:m09Je"k*s%q-5o;Kc!]H,kb8gK/]2j?=9LL97g-^P%9fEN%7a%Yu-E/R(U"2%#$Tek/JNCQfC:QgNl4b,ho7Z]Y0@Xgbj^?W6Sj@4rHI8[,\l,Qn?sBTG:A:lGdssO>pg+>`npe&Nmcb/Em^NC0gbqj\AlD[af6O@04K-h229gQEqPl;UPD6sXT;([UDM#ngDdJcj&q)h:C6+(ol.:d8i1pYd_uWampgf!C>CH;J5*B+l:jp8]'%\'B*Yjo&M+lLb*3Zt9NqM!,%GnAhRNVJK(Pr&!V;0R,1W'C&cVa%NDV;LAqGKB@W!OB&G19iEafLh>^XlQTZO=.PeDCb$ZEO2<mo6=db31-A^.Lfl0n8f^UM/kqm3NN/P2VEMTY$tLp6Yp83soY\.A53i5fW^[7%3H7K0]q_:?uK!4:Jg_f;KhTHtkP=JFhUKAlT:;TprDcUKLB9[Ok9R?TD,+.okuUQ-bi;!pQ>+iJocoM])@b<<gu[Ast&0`Uu\Pm#$(^.OFB@E6"2;![9PSA4t%bHIRUj8$0L6>j^-CodZt0#d.=rG9XS45K(Quq?B#p6P2fTV9],[!)!I!>uncCOO@)tYqcPZ-sJ%NIGY3T;!0g&fGOl^&B=D:gI.jDIf]S0l+m~>
+endstream
+endobj
+15 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1821
+>>
+stream
+Gat=+gMYb8&:O:S9HP2*M+."g.?4e7:(.8"dkm@4$5b?qj@\-Zj>'ugMZ1>&Q6IV8$C"Z`:!9(fF#e<H7kWYirL)_7^JF+R`Zrg-l(#E5$#06rhFp_8324qp5sa_E?8RThn/QB-Gng'A`t(OuL;U9K%l%(IDGMCrf-AU]r?1e_N1;!tK7NO[fl.om&Pad-!:GT8j%&uJ2b/3RXbf6$fYXm,D[aR`\+(d<*N7kXRc\]QS_X314q6`Sh4JUL^:g,NUWN3%h8dY15A)hO7+:=[Zp^Jj2.!f#LXgb`$VA0p7'QjW3hn\.f^?P!`a03oce._?-bY5/NCXbm0hZOLFm[XmZ"o%d(AHf85W3FRL@"DDjNq1@e=r$Rjg(0e<BA=qK<064q]"u+T^M#'W7Rd?KG7W;=O`0^9eK#eP\X3]/gLHpbn[>Dn>U6=PtoY>V<T?Q9i]<0"u/NGM?RR;Ke)go'NA-(60ZBKFJC?!<9PeJ=m*Zd7cKpN>l_F:PqM:#=(q&.gk>Po%Q;@gD#X_*)p9>@gn3^iD6h/D&a94qGN;2*ZU5hr-^iHekF82)+dE@]23QUtJlKRP-r\m)Fb-)r@c8;$D]HAb:%+RT+tkbJOug@]aE-l4mp3fPGW[%<pF3VH^nL'a@C&9b))PB@Imu*,pFD-"<lo"'4+$g-<?/BCUV(;QFX7ZY(d%hU<g>'BeXAgS*0-e&i-M%P8?!#"OI%G,5-1&"=V?`%?/lfiT@D*q5Blnn",R>=:Fu4K74f<\<L(ieK:/KB;=#;,MoH!)0O:"X*fI&Peu:.aEs*N"&8%DcA1<nK.Hrj[\s&\]Y&I`U'!s"G%&&Cg;KM^c&]IM-K3a5R,f0%/4c$2%Q_Y5^C8F`?pg`,/@Qcl7id.%mkV6b%.cCLg3",ZaC4`\Nb]T8!34?<@^1Fi%s'Kk`6>OJ%DGQd8(t<(RK*h1SPf&$MOFWtR8lR3@/R)747B3HqlU30-;tj*E3S1KEQ`Q,U#?<6glPKu#[I\B>FE:G"pbg%.6tAlQ#qME&kdZ=oBR,[tM8Z:qSit.^I(Y+C[aD%jicX)/:aJ*,D-dZr?I[XH`(hT=i4cFePVR(hELbWXn,r:C+Ko_&I,DtBe-L#5*7ESqr"c8Cns7t";4(a]5nI*ET@qodFfB^P%$#H(D%D$EVp8n@Hht<$dVeZ*H.9)QoR"W-rD54uEfN`f5uci*Z,J&$K,_3KOlon0\Ida3L!U[)?M4dnrS=+FdTcD2=ms=J=,-triPc^O?gi*nT63JQ?=jQg1XrMF3<\s=-W%CYDGd>SV#,C`RP(1UgrD6Wl7=67O][6@dIW:>]dt/E_%5m&9]-#To+%AdJS3?T",'%g]ZDq`D(&O7RI*bH.80;*RC;c@gB#M%^8OFp1PoCo,6M\C_.JpKpUc"B\CbaF/ANe$2\cNkAWAs)Q=K(j9tCL*QC19Sc<7BK<O-HC]Z0WDWoTKN_\T,k&tH#7%5/<?;pJt(n'X0478I_+0lI^FK<M:]gNp_OU^WoWekY.`T/uO$"*RKJSi;Thca;VR3%-Z1/!6^/mGA3'%&8[Y_O?+*KpUWp+hm+(X%Wa8)7Y:_Qss0*QG'2aati<&iq&J9d-r(pC6c8i)ia(":!O1[3AMlnk"s)H)\1]J^^qqKMa7d$r+oX`?&t>=bLQhiSfTWi)sdb2c-ibcV(C&SYbbVLNR@,Ul80Y/9<Gb%]/@MrM4)@iEMo;J7'JE(DmCC5/(C/t0a2ilgt:Ofg8UTF08d=e+Cf?B9a6(<s&aU(3oJA%bp"0`2a\!hLr&0)RHsfP?roka!LmV(4\eG\-9Rl5FRhZM2H,#~>
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1496
+>>
+stream
+Gat=*H#MFq'`UCiiZU[>A?f:"U9:lki4)>p/F>4E_)B(o+Nq-o<L,`f3BHfEmuc,]/&ipR2YE*f489j=.2_iRl8MfH>`Rae2$M-11]tl,LX@\YNK/g3_:)6i-79#**",G4W(SRAbTVpd$BF-YI'Fh0nDsojV78sN_+^=![tna<dtD:"F$,po8;.<a:mQ1>XEDpRZmMbWADg&j4^s`f,*eJ!fSgr#95Cnfdo$.g0>O4gTC5!M%;uIL>NcS%pV[!gcSHF:"f!.u:b53NL@W>+$$5:U"n7gIgbNLRf=%[NgLS6t-?!SGn\:-"&)C.&Z?=HE-#sI6:$6@H$rD-)>ar5BC/5fen>Se5l<+6Y/uC=Q>\#jrdU\sGbEd(]iFdpCdlV6-Bql)!AWnU5K4MM",;f00jpUrD(dO4;nb`IN5lf^lTCr>Nm/HEC&cR[N4S>EFWr]c'I:WOM'"pEk+ZIX!_iq]3b`[)4k8<KTTDJH5`(HXR>oD-g55u265u^M]]L2_9KIkt]ei-]N^70n:r+.1[h:sD`LA;nI/5#guW+$tk/H%7DT0=U\FF4;me=(p6.RepAq"4@P"o%WjJq]ij:;.HnAG'<f_IOD'k&N=#a2a`.R.AA9D^%J(M)%9\eF0?hIaserq1a^M-#%c#p/MW'PffV4;G8:.Q;J:@>OMe;<$6&L>.74?6,)@.i91+/iUUU14.3t1kL%2FrZAXLp7^Jg.aD@bHPF8K.-4sK)r;8UK4BnhnFilW"Qll7T%^j*Y$$+:YAZoA+)X9b!'XZEQ:n>bZ8r`\<=EH1fKomG0+ACh3YcED8*pN)TEbZUB'VRm"#/9LF^A3,Y`d3>a<Uph<"LN+rk62bQ-WYo57b4A5q0X\ZpN.F1g$p<,!7LBL4Sg*1SIOY1CQ(9?.UU3B6Ab<b%>un[&M#I#H%Cm4O1oNUp0F-9Pj1pC/_D&3CFF>QkIa:g^XHURc97YJRpSgU*>5]cI0/,b&iaP\J%U&I8=AO"M1@Nq^PWJF"Xo\CJ.\D9AsrG\gQ3?&k0p;82$Y&%iHhW@IQ/'nOgjqL@"4;-Y:s-RP<%(H&V9)`<7P[OG=-K5Isa&].<jJACFd5nfj(JL%p(5n8+.+dl%-f1j02tK=p]KC'[1)jJsIh39cgTs7<%]`m.0-SetGO$XQO8?Hrne:;trGc)XTYf+)\5fAcJ.lIMj_UYOh2Blg2<C)re6H/,_Hk#jRN3>F]s9[dF)BtG.)*6U2XN9^2EldLnuCJ5%B&oKCiRH!"Dlgp)Ka)c&m&re6bI0Y9R,@XfaNAoH=?7AGSrD;,-%Ea!@CJ:Mc2Vhd**b[>"8e%g8=cR4C"(d=5jb%,9c!;-od6`A.?AUr('([Bhq@#1("MpPkk[4]f+ar@J+tKB-VVu><dL7HUi(pS;[0#=""&B<;s$;Y`jW#[K(4M!DSLrsJ%nY_Z[Xq'!,UIRcUn+a6A*o2!`hZ!U5c$R5X&H+59$=kJ<`$M(0\L+j3;OHEcWbY~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000344 00000 n 
+0000000424 00000 n 
+0000000473 00000 n 
+0000000761 00000 n 
+0000008034 00000 n 
+0000008141 00000 n 
+0000008248 00000 n 
+0000008357 00000 n 
+0000008466 00000 n 
+0000008575 00000 n 
+0000008653 00000 n 
+0000008759 00000 n 
+0000008961 00000 n 
+0000011194 00000 n 
+0000011269 00000 n 
+0000011471 00000 n 
+0000013385 00000 n 
+0000013587 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+15176
+%%EOF

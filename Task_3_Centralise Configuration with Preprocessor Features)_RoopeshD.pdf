@@ -1,0 +1,295 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (\050anonymous\051)
+/CreationDate (D\07220261228120338\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261228120338\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (\050anonymous\051)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 12 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3563
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 542.5 24 Tm (1) Tj T* ET
+q
+1 0 0 1 54 774 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 16 Tf 20 TL 215.716 0 Td (TASK 3) Tj T* -215.716 0 Td ET
+Q
+Q
+q
+1 0 0 1 54 746 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 16 Tf 20 TL 62.196 0 Td (Centralise Configuration with Preprocessor Features) Tj T* -62.196 0 Td ET
+Q
+Q
+q
+1 0 0 1 54 725 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL 155.478 0 Td (8 Marks | Bloom\222s Level: K4 \226 Analyse) Tj T* -155.478 0 Td ET
+Q
+Q
+q
+1 0 0 1 54 702 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F3 11 Tf 0 0 0 rg (Name:) Tj /F2 11 Tf ( V P Pragadeesh  ) Tj ( ) Tj (  ) Tj /F3 11 Tf (Register No:) Tj /F2 11 Tf ( 1912260577) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 679 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 628 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 34 Tm /F2 11 Tf 15 TL (To centralise water tariff settings in a C program so that a change in the rate updates every bill consistently.) Tj T* (This example uses a flat rate per kilolitre \(kL\) and a fixed service charge. All amounts are stored in integer) Tj T* (paise for accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 605 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (2. Source code \226 water_tariff.c) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 320.8 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 269.8 Tm /F4 8.4 Tf 10.7 TL (#include <stdio.h>) Tj T*  T* (#define RATE_PAISE_PER_KL 1250) Tj T* (#define ENABLE_DIAGNOSTICS 1) Tj T*  T* (enum BillType { RESIDENTIAL, COMMERCIAL };) Tj T* (static const long long SERVICE_CHARGE_PAISE = 5000;) Tj T*  T* (long long calculate_bill\(int units_kl\)) Tj T* ({) Tj T* (    return units_kl * \(long long\)RATE_PAISE_PER_KL) Tj T* (           + SERVICE_CHARGE_PAISE;) Tj T* (}) Tj T*  T* (int main\(void\)) Tj T* ({) Tj T* (    int usage1 = 10, usage2 = 20;) Tj T* (    long long bill1 = calculate_bill\(usage1\);) Tj T* (    long long bill2 = calculate_bill\(usage2\);) Tj T* (#if ENABLE_DIAGNOSTICS) Tj T* (    printf\("Rate: %d paise per kL\\n", RATE_PAISE_PER_KL\);) Tj T* (#endif) Tj T* (    printf\("Bill 1: Rs %lld.%02lld\\n", bill1/100, bill1%100\);) Tj T* (    printf\("Bill 2: Rs %lld.%02lld\\n", bill2/100, bill2%100\);) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 54 297.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (3. Selection of configuration features) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 261.8 cm
+q
+BT 1 0 0 1 0 19 Tm -0.034563 Tw 15 TL /F3 11 Tf 0 0 0 rg (#define:) Tj /F2 11 Tf ( The rate macro is replaced before compilation. It has no declared type. The diagnostic macro controls) Tj T* 0 Tw (conditional compilation. Both are available from their definition onward in this file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 223.8 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F3 11 Tf 0 0 0 rg (const:) Tj /F2 11 Tf ( SERVICE_CHARGE_PAISE is a typed, read-only integer constant. Its static file scope limits linkage) Tj T* (to this source file, and the compiler checks its type.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 185.8 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F3 11 Tf 0 0 0 rg (enum:) Tj /F2 11 Tf ( BillType gives readable names to customer categories. These categories are reserved for future tariff) Tj T* (rules and do not change the current flat-rate calculation.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+87.102 702.913 71.252 12.4 re
+f*
+0 0 0 rg
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 87.902 706.033 Tm
+(Roopesh\056D) Tj
+T*
+ET
+1 1 1 rg
+n
+232.203 702.913 56.6 12.4 re
+f*
+0 0 0 rg
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 233.003 706.033 Tm
+(1911260284) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font 14 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1387
+>>
+stream
+Gatm:>u0K?'Rf.G>\USYZPkSjgU*2n.Vr7]AJl75bmP0T,WDil`6R!F;uZ_:4/F#m#o^1NBLu[jO)rT0:-p[!8bgR\U=1!.3_q0gdB'!O&.N;r8^l?Y\DO'$\/e)[S(l%769==!.J9p=U;PgmRf,mchu&p]#Fd"r)NBjapYp/<bdTsXeFU::SbFStLJ4\nF#\th-B'L5UMM+'S13Vn/*i.5;QHp!s5:5Q/j8Vp2e^\5-qUkq>q"s5-jel."AkmKeO!H:]>GSGlR7b]5#BLY*\JZuQV5U1Kpar%VfBAU3fTmOX/!raP>N#jq=WH\ThQi'j8<'tnJY$uB[g'HTOUbpi+*OZ^Nit(>N^),_c'^(Pamj(A<`guh']o*U`[W]:I<;f'bA?!eB-a"@*`$MZmq]h/N<_=/dpnEf8>7(a`+,X>*aQa"kdiOML%Jj=k%p1Z!Tg$9K/0go_s/WEJs;Mc2D"9.(^.G1i7%'3=r@g46ac8NU-!d8Yb?r(.B.V/W/BpofJm=]1%jBNn]Fu_]p&f"lrXp"arf\9+=Mb_Q]bDb!_XTAJfD:)O:,J+po6OC(;!GBW%hN1hhdgffXt-&R?g*F*-.0/0;4CmCKWue;16h8%"Z*OjT02I9`b!$!@4UTh@Rq\0PC<W\2tJ%WRr7h;.P/[M0`r,kaC:Ea%kFBkqE<IM^L@(9D1q2*&@?hZ%RMq=EnCmHij!Q6a]4j(9QV=W;km?\@p"o%.LA0otOa*D&ar,KJ*:qHLVVasQ:/_EM9Y`E[-CA4G,nG/_V?c1/_NjRMrt#0e<]W5+"k#[7W)!7HL0jIO@&`l%Nn5E'8R3]7=Y5=03jAR)iDL@;,&V0#MC']kOD[^1Kmr*7#Y'&%FNIA#T17SG,[/3M"M6li#/XW_L_4/=N!HB#@^%RdCb2fup[g9@uHM5<g,YlFEM.=j)OH;R5W%ZpZo@b#3sFI"f(0NP8(b(KiH3cD5q.U[d-&]Lm7d=]i$?Yb12d,f)T)2Uk1!U1-+!BEMZFGF;L[mk]T//.SKPs:i_D6[k0&6<9<+\fk8'#**meotnRg0NaDg'MJTH`I%Tmb]f'!!,]Q1<2SkG%fuC`@o$;ce3r+`BgIK:dAXbn*LYT1[I9,BZ`#"i!a%UghO0hi-G74rM;^u^Ir*MCG#Plj&BQko9'KkID.d:n7L]+gt+p$]&k;@+^9k`,J%b3n1C]+9%KK^C9r[K0[mnLDUn6c7RFRMNTe!9o;6qk,6e@F"DimaF9/'CP:]i7YVL@m@U?Y9)SF6.7_t/EA+g?>mO.P:/9kCZ]+E'+C[?>2nL"<TlTlK?]'pcR!g_IUD4oJ5N`PPf2<(^+$;`aa=uk?oZR3mjn:-ZV2ko"E*?9uRI,$hP#Y+:rGrk^2.jf,q~>
+endstream
+endobj
+14 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000344 00000 n 
+0000000410 00000 n 
+0000000459 00000 n 
+0000000726 00000 n 
+0000004341 00000 n 
+0000004448 00000 n 
+0000004555 00000 n 
+0000004664 00000 n 
+0000004773 00000 n 
+0000004882 00000 n 
+0000004988 00000 n 
+0000005180 00000 n 
+0000006660 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+6724
+%%EOF
